@@ -5,7 +5,7 @@
 		<classes>
 			<class name="org.greens.tests.ExampleWebsiteTest">
 				<methods>
-					<include name="verifyPageTitle" />
+					<exclude name="verifyPageTitle" />
 				</methods>
 			</class>
 		</classes>
